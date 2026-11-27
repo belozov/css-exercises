@@ -1,1 +1,23 @@
 /* Add CSS Styling */
+.first-class{
+    background-color:lightcoral;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#first-id{
+    color:blue;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50px;
+
+}
+
+.larger{
+    font-size: 30px;
+}
+
+#second-id{
+  background-color: lightgreen;
+    font-size:30px;
+    font-weight: bold;
+
+}

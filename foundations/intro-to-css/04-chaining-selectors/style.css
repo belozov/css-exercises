@@ -1,1 +1,11 @@
 /* Add CSS Styling */
+
+.avatar.proportioned{
+    height: 200px;
+    width: 200px;
+}
+
+.avatar.distorted{
+   height: 400px;
+   width: 150px;
+}
